@@ -1,0 +1,97 @@
+🧒 Main Character Description (Consistent Cartoon Style)
+
+To keep the character consistent in every frame, use this description in all prompts:
+
+Character Description:
+
+9-year-old cartoon boy
+
+Brown skin
+
+Short black hair
+
+Big brown eyes
+
+Round cute face
+
+Wearing a yellow T-shirt
+
+School bag
+
+Soft 2D cartoon style, bright colors, child-friendly look
+
+Use this in every scene to maintain consistency.
+
+
+
+🎬 Scene-by-Scene Image Generation Prompts
+
+
+
+Each prompt includes the cartoon style instruction:
+“Colorful 2D cartoon style, soft outlines, expressive faces, child-friendly animation look.”
+
+📌 Scene 1 – Amir Walking Home
+
+Prompt:
+“Amir walking home from school on a sunny afternoon, smiling and relaxed on a clean street. Trees and houses in the background. Use character description. Colorful 2D cartoon style, soft outlines, child-friendly design.”
+
+📌 Scene 2 – Amir Finds the $100 Bill
+
+Prompt:
+“Amir stopping suddenly as he notices a crisp 100-dollar bill under a leaf on the sidewalk. Close-up of his surprised cartoon face and wide eyes. Use character description. Colorful 2D cartoon style, expressive emotions.”
+
+📌 Scene 3 – Picking Up the Money
+
+Prompt:
+“Amir bending down and picking up the 100-dollar bill gently. Innocent surprised expression. Use character description. Bright 2D cartoon style, smooth shading.”
+
+📌 Scene 4 – Asking People Nearby
+
+Prompt:
+“Amir politely asking cartoon adults around him, ‘Did you lose money?’ People shaking their heads. Use character description. Friendly, soft 2D cartoon style.”
+
+📌 Scene 5 – Grocery Store Scene
+
+Prompt:
+“Inside a small corner grocery store. Amir asking a friendly shopkeeper about the lost money. Colorful shelves in the background. Use character description. Soft 2D cartoon style.”
+
+📌 Scene 6 – Checking Park Benches
+
+Prompt:
+“Amir checking cartoon park benches, looking around curiously. Trees, flowers, bright sky. Use character description. Warm 2D cartoon style.”
+
+📌 Scene 7 – Checking the Bus Stop
+
+Prompt:
+“Amir standing at a cartoon bus stop, looking around for someone searching for money. Use character description. Clean 2D cartoon style.”
+
+📌 Scene 8 – Thoughtful Moment
+
+Prompt:
+“Close-up of Amir’s thoughtful cartoon face as he remembers his parents’ advice about honesty. Soft glow behind him. Use character description. Gentle 2D cartoon style.”
+
+📌 Scene 9 – Candy Shop
+
+Prompt:
+“Inside a bright cartoon candy shop filled with colorful candies. Amir buying a small candy with a happy smile. Use character description. Vibrant 2D cartoon style.”
+
+📌 Scene 10 – Bookstore Scene
+
+Prompt:
+“Amir inside a cozy cartoon bookstore choosing two adventure books from a shelf. Use character description. Warm 2D cartoon style.”
+
+📌 Scene 11 – Toy Store
+
+Prompt:
+“Amir inside a cartoon toy store selecting a small colorful toy car. Toys arranged neatly under bright lights. Use character description. Playful 2D cartoon style.”
+
+📌 Scene 12 – Clothing Shop
+
+Prompt:
+“Amir in a cartoon clothing shop picking out a bright blue striped shirt from a rack. Use character description. Soft, bright 2D cartoon style.”
+
+📌 Scene 13 – Final Scene at Home
+
+Prompt:
+“Amir sitting on his bed in his cozy cartoon bedroom, smiling proudly while thinking about his wise choices. Use character description. Warm evening lighting, 2D cartoon style.”
